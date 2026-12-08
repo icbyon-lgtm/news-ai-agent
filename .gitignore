@@ -11,12 +11,17 @@ node_modules
 dist
 dist-ssr
 *.local
+.vite
+
+# Python
+__pycache__
+venv
+.env
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
 .idea
-.env
 .DS_Store
 *.suo
 *.ntvs*
