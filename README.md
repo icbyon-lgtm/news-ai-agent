@@ -3,9 +3,11 @@
 A title based AI News Application that fetches live news, deduplicates it, then ranks the news by importance. User approval is required before publishing a final briefing.
 
 ## Screenshots
+**Main live news UI**
 ![Review Desk](./screenshot1.png)
+
+**Approved live news UI**
 ![Final Briefing](./screenshot2.png)
-![LLM failure fallback](./screenshot3.png)
 
 ## Tech Stack
 - **Frontend**: React (Vite), LocalStorage
@@ -23,6 +25,7 @@ A title based AI News Application that fetches live news, deduplicates it, then 
 
 ## Failure Handling (Engineering Choices)
 - **LLM Failure Fallback**: If the Gemini API fails, the backend gracefully falls back to returning unranked articles (`[Unknown]`, `0`) instead of crashing the server.
+![LLM failure fallback](./screenshot3.png)
 - **User-in-the-Loop**: User can approve or reject the news to prevent AI hallucinations or bad rankings.
 - **State Persistence**: Used `localStorage` to save user approval progress.
 
